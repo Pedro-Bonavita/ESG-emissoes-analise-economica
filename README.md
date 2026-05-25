@@ -1,4 +1,4 @@
-# 🌍 Deep Dive: Dinâmica de Emissões de GEE e Intensidade Econômica
+# 🌍 Dinâmica de Emissões de GEE e Intensidade Econômica
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
@@ -60,7 +60,7 @@ Este projeto investiga a dinâmica das emissões de Gases de Efeito Estufa (GEE)
 - [ ] Calcular e analisar a intensidade de carbono econômica (emissões/PIB)
 - [ ] Identificar padrões e tendências na relação emissões vs. economia
 - [ ] Avaliar a hipótese da Curva de Kuznets Ambiental (EKC)
-- [ ] _[Adicione outros objetivos conforme necessário]_
+- [ ] _[Adicionar outros objetivos conforme necessário]_
 
 ---
 
