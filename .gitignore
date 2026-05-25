@@ -1,0 +1,61 @@
+# =========================
+# Ambientes Virtuais Python
+# =========================
+venv/
+env/
+.env/
+.venv/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Dados (arquivos grandes)
+# =========================
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.json
+data/raw/*.parquet
+data/external/*.csv
+data/external/*.xlsx
+# Nota: mantenha arquivos README dentro das pastas de dados
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Variáveis de Ambiente
+# =========================
+.env
+.env.local
+
+# =========================
+# Outros
+# =========================
+*.log
