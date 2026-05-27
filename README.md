@@ -39,7 +39,7 @@
   INSTRUÇÕES: Descrever o contexto geral do projeto.
   - Qual problema estão investigando?
   - Por que é relevante?
-  - Qual a pergunta central de pesquisa?
+  <!--Qual a pergunta central de pesquisa?-->
 -->
 
 Este projeto investiga a dinâmica das emissões de Gases de Efeito Estufa (GEE) e sua relação com a intensidade econômica, buscando compreender como o desenvolvimento econômico se relaciona com os padrões de emissão ao longo do tempo.
@@ -59,7 +59,6 @@ Este projeto investiga a dinâmica das emissões de Gases de Efeito Estufa (GEE)
 - [ ] Mapear a evolução temporal das emissões de GEE por país/região
 - [ ] Calcular e analisar a intensidade de carbono econômica (emissões/PIB)
 - [ ] Identificar padrões e tendências na relação emissões vs. economia
-- [ ] Avaliar a hipótese da Curva de Kuznets Ambiental (EKC)
 - [ ] _[Adicionar outros objetivos conforme necessário]_
 
 ---
